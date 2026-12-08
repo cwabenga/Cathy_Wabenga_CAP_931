@@ -1,0 +1,235 @@
+{
+  "timestamp_utc": "2026-12-08T23:30:32.970554+00:00",
+  "guardrail_off_topic_blocked": true,
+  "guardrail_message": "Not a business product/service",
+  "comparison": {
+    "baseline_prompt_20b": {
+      "latency_seconds": 12.109,
+      "metrics": {
+        "word_count": 650,
+        "unique_source_ids_cited": 0,
+        "has_all_5_required_sections": false
+      },
+      "output": "**Databricks \u2013 The Enterprise\u2011Grade Data & AI Platform**\n\n| What it is | Why it matters |\n|------------|----------------|\n| **Unified Lakehouse** \u2013 Combines the best of data lakes and data warehouses in a single, scalable platform. | Enables teams to store, process, analyze, and serve data from one place, eliminating data silos. |\n| **Databricks Data + AI Platform** \u2013 A suite that covers data engineering, data science, business intelligence, and AI model deployment. | Gives data & AI teams a single, end\u2011to\u2011end workflow from ingestion to production\u2011grade AI. |\n| **Lakebase** \u2013 Serverless, fully\u2011managed PostgreSQL that lives inside the lakehouse. | Provides a transactional layer for real\u2011time apps and AI agents without the operational overhead of a separate database. |\n| **Agentic Enterprise** \u2013 Focus on building AI agents that are grounded in business data and governed end\u2011to\u2011end. | Helps enterprises move from experimentation to reliable, cost\u2011controlled AI deployments. |\n| **Multi\u2011cloud, no lock\u2011in** \u2013 Run workloads on any cloud provider while keeping data and models portable. | Gives flexibility to choose the best cloud for each workload and avoid vendor lock\u2011in. |\n| **Trusted by data & AI teams worldwide** \u2013 Recognized by Gartner and used by large enterprises for mission\u2011critical workloads. | Proven track record of reliability, performance, and security. |\n\n---\n\n## How CloudPulse Data Optimizer Enhances Databricks\n\n| Feature | What CloudPulse does | Why it\u2019s valuable for Databricks users |\n|---------|----------------------|----------------------------------------|\n| **Automated cluster right\u2011sizing** | Continuously monitors cluster utilization (CPU, memory, I/O) and recommends or automatically applies optimal size changes. | Databricks clusters can be over\u2011provisioned or under\u2011provisioned. Right\u2011sizing reduces idle capacity, cuts spend, and keeps workloads fast. |\n| **Query caching** | Detects frequently executed queries, materializes results, and serves them from cache on subsequent runs. | Databricks workloads often involve repeated analytical queries. Caching eliminates redundant compute, speeds up dashboards, and lowers cost. |\n| **FinOps cost alerts** | Tracks spend across all Databricks clusters, jobs, and notebooks; sends alerts when thresholds are breached or when anomalous usage spikes. | Gives finance and operations teams real\u2011time visibility into AI/analytics spend, enabling proactive cost control. |\n| **Integration with Databricks APIs** | Uses the Databricks REST API to fetch cluster metrics, job logs, and run details; can trigger cluster resizing or cache invalidation. | Seamless plug\u2011in\u2014no custom scripts or manual intervention needed. |\n| **Cross\u2011cloud support** | Works with Databricks on AWS, Azure, and GCP, respecting each provider\u2019s cost model. | Enterprises that run Databricks in multiple clouds get consistent optimization across all environments. |\n| **Governance & audit** | Logs all optimization actions, provides audit trails, and can enforce policies (e.g., max cluster size). | Aligns with Databricks\u2019 end\u2011to\u2011end governance framework, ensuring that cost savings don\u2019t compromise compliance. |\n\n### Typical Use\u2011Case Flow\n\n1. **Data Ingestion & Lakehouse** \u2013 Raw data lands in a Databricks lakehouse; Lakebase provides transactional support for real\u2011time apps.  \n2. **Analytics & AI Jobs** \u2013 Data scientists run notebooks and scheduled jobs on Databricks clusters.  \n3. **CloudPulse Monitoring** \u2013 Continuously collects cluster metrics, job runtimes, and query patterns.  \n4. **Optimization Actions**  \n   * *Right\u2011size* clusters that are consistently under\u2011utilized or over\u2011utilized.  \n   * *Cache* hot queries to reduce compute on repeated runs.  \n   * *Alert* finance when spend exceeds budget or when a job spikes unexpectedly.  \n5. **Governance** \u2013 All actions are logged; policies can enforce limits on cluster size or cost per project.  \n6. **Feedback Loop** \u2013 Optimized clusters and cached queries lead to faster notebooks, lower bill, and more reliable AI model training.\n\n---\n\n## Bottom Line\n\n- **Databricks** gives enterprises a single, powerful platform for data engineering, analytics, and AI, with built\u2011in governance and multi\u2011cloud flexibility.  \n- **CloudPulse Data Optimizer** plugs into that platform to **automate cost\u2011saving actions** (right\u2011sizing, caching) and provide **FinOps visibility** (alerts, reporting).  \n- Together, they enable data & AI teams to **focus on value\u2011adding work** while keeping infrastructure lean, performant, and financially transparent."
+    },
+    "improved_4stage_20b": {
+      "latency_seconds": 9.109,
+      "metrics": {
+        "word_count": 367,
+        "unique_source_ids_cited": 4,
+        "has_all_5_required_sections": true
+      },
+      "accepted_claims": 5,
+      "total_claims": 5,
+      "output": "### 1. Company Strategy & Relevance  \nCloudPulse Data Optimizer is engineered for modern data\u2011engineering leaders who must keep cloud warehouse spend in check while scaling analytics workloads.  The product delivers **automated cluster right\u2011sizing** (S05), enabling real\u2011time workload tuning that can cut query spend by up to **40\u202f%**.  This aligns with Databricks\u2019 emphasis on **context, control, and choice for AI** (S03), offering a complementary governance layer that helps enterprises balance performance with cost.  By integrating with Databricks\u2019 single\u2011database platform (S01) and serverless Lakebase (S02), CloudPulse positions itself as a cost\u2011optimization plug\u2011in for the leading data\u2011and\u2011AI stack.\n\n### 2. Competitor Mentions & Differentiation  \n- **Databricks** \u2013 Recognized as a leading data and AI platform for enterprises (S01).  It offers a unified database that supports AI, applications, and agents (S01) and the serverless Lakebase PostgreSQL service (S02).  \n- **Differentiation** \u2013 While Databricks focuses on unified data and AI capabilities, CloudPulse zeroes in on **automated workload tuning** and **cluster right\u2011sizing** (S05).  This specialization delivers tangible cost savings without requiring architectural changes, making it a lightweight, high\u2011impact add\u2011on for teams already invested in Databricks.\n\n### 3. Key Leadership & Outreach Angle  \nNo verified evidence retrieved in current scrape regarding executive leadership or direct outreach initiatives.  The outreach angle should therefore emphasize the **value proposition**: a plug\u2011in that reduces cloud warehouse spend by up to 40\u202f% through automated tuning, directly addressing the budget\u2011conscious VP of Data Engineering.  Highlight the synergy with Databricks\u2019 governance framework (S03) to reassure stakeholders that cost optimization will not compromise data quality or compliance.\n\n### 4. Product & Public Filing Summary  \n- **Core Feature**: Automated cluster right\u2011sizing (S05).  \n- **Benefit**: Up to 40\u202f% reduction in query spend, achieved without manual intervention.  \n- **Integration**: Works natively with Databricks\u2019 single database and Lakebase, leveraging existing data pipelines.  \n- **Public Filings**: No verified evidence retrieved in current scrape regarding SEC filings, 10\u2011K data, or other public disclosures for CloudPulse.\n\n### 5. Verified Source Links  \n- [S01] Databricks: Leading Data and AI Platform for Enterprises \u2013 https://databricks.com  \n- [S02] Lakebase: Serverless PostgreSQL for Apps and AI Agents \u2013 https://databricks.com/product/lakebase?itm_source=www&itm_category=home&itm_page=home&itm_offer=lakebase  \n- [S03] Databricks Data + AI Platform: Unified Data and AI \u2013 https://databricks.com/product/data-intelligence-platform?itm_data=homepage-pilltabs-exploretheplatform&itm_source=www&itm_category=home&itm_page=home&itm_offer=data-intelligence-platform  \n- [S05] Uploaded Product Overview Sheet \u2013 local://uploaded_product_overview"
+    },
+    "improved_4stage_120b": {
+      "latency_seconds": 11.72,
+      "metrics": {
+        "word_count": 339,
+        "unique_source_ids_cited": 0,
+        "has_all_5_required_sections": true
+      },
+      "accepted_claims": 5,
+      "total_claims": 5,
+      "output": "### 1. Company Strategy & Relevance  \nDatabricks positions itself as a **\u201cLeading Data and AI Platform for Enterprises\u201d**\u202f\u3010S01\u3011 and emphasizes end\u2011to\u2011end governance of data, AI, and cost through its Data +\u202fAI Platform\u202f\u3010S03\u3011.  The platform\u2019s focus on cost\u2011governance aligns with the growing FinOps agenda in large data\u2011engineering orgs, creating a clear opening for complementary tools that surface spend\u2011driven insights and automate query\u2011level tuning.\n\n### 2. Competitor Mentions & Differentiation  \n- **Databricks Lakebase** \u2013 a fully\u2011managed, serverless Postgres service that leverages familiar open\u2011source tools and offers cross\u2011cloud recovery and \u201cagent branches\u201d to lower operational risk\u202f\u3010S02\u3011.  \n- **Databricks Data +\u202fAI Platform** \u2013 provides unified governance across access, quality, and cost\u202f\u3010S03\u3011.  \n\n**Differentiation:** CloudPulse\u2019s core value lies in **automated workload tuning** and a **FinOps cost\u2011alert feature** (see S05). While Databricks delivers platform\u2011wide cost\u2011governance, CloudPulse delivers **real\u2011time query\u2011level spend alerts and automatic tuning**, enabling VP\u2011level data engineering teams to act instantly on cost anomalies without building custom pipelines.\n\n### 3. Key Leadership & Outreach Angle  \nNo verified evidence retrieved in current scrape regarding specific Databricks or CloudPulse leadership names, titles, or recent public statements.\n\n### 4. Product & Public Filing Summary  \n- **CloudPulse Data Optimizer** (product overview sheet\u202fS05) includes a **FinOps cost\u2011alert capability** that notifies engineers when query spend deviates from defined budgets.  \n- The product is marketed to **reduce cloud data\u2011warehouse query spend** (value proposition) and to **automate workload tuning**, though no publicly filed percentage\u2011reduction figure is verified in the current scrape.  \n- **Strategic Signal:** The combination of Databricks\u2019 cost\u2011governance emphasis (S03) and CloudPulse\u2019s FinOps alerts (S05) suggests a strong opportunity for an integrated cost\u2011optimization solution within the Databricks ecosystem\u202f\u3010S03\u3011\u3010S05\u3011.\n\n### 5. Verified Source Links  \n- **S01:** Databricks \u2013 \u201cLeading Data and AI Platform for Enterprises\u201d \u2013 https://databricks.com  \n- **S02:** Lakebase \u2013 serverless Postgres \u2013 https://databricks.com/product/lakebase?itm_source=www&itm_category=home&itm_page=home&itm_offer=lakebase  \n- **S03:** Databricks Data +\u202fAI Platform \u2013 https://databricks.com/product/data-intelligence-platform?itm_data=homepage-pilltabs-exploretheplatform&itm_source=www&itm_category=home&itm_page=home&itm_offer=data-intelligence-platform  \n- **S04:** Snowflake \u2013 *No verified evidence retrieved in current scrape* (unavailable)  \n- **S05:** CloudPulse Product Overview Sheet \u2013 local://uploaded_product_overview  \n\n*All statements above are drawn exclusively from the verified sources listed.*"
+    }
+  },
+  "full_20b_run": {
+    "timestamp_utc": "2026-12-08T23:30:07.136700+00:00",
+    "model_used": "openai/gpt-oss-20b",
+    "inputs": {
+      "product_name": "CloudPulse Data Optimizer",
+      "company_url": "https://databricks.com",
+      "product_category": "Cloud Data Platform Cost Optimization",
+      "competitor_urls": [
+        "https://snowflake.com"
+      ],
+      "value_prop": "Reduces cloud data warehouse query spend by up to 40% with automated workload tuning.",
+      "target_customer": "VP of Data Engineering"
+    },
+    "stage_1_sources": [
+      {
+        "source_id": "S01",
+        "role": "target_company",
+        "url": "https://databricks.com",
+        "title": "Databricks: Leading Data and AI Platform for Enterprises",
+        "excerpt": "Databricks: Leading Data and AI Platform for Enterprises Skip to main content One database for AI, apps and agents Lakebase is serverless Postgres for applications that scale Explore the product See demo TRUSTED BY DATA + AI TEAMS JUNE 15\u201318 / SAN FRANCISCO Secure your spot today! Last chance to register. Don\u2019t miss the largest global event for the data, analytics and AI community. Register now THE DATABRICKS DATA + AI PLATFORM Build and run apps, agents and AI on your data Platform Database AI Business intelligence Governance Data warehousing Data engineering The Databricks Data + AI Platform Unify your data, analytics and AI. Use it to power agents, apps and natural language insights. Explore the platform Modern applications need a lakebase A lakebase delivers the unified transactional layer that ties together your data, AI and governance, making it easy to build, deploy and manage production applications on a single platform. Explore Lakebase Build AI agents that work in the real world The best AI isn\u2019t just smart \u2014 it works for your business. Build high-quality, production-ready AI agents grounded in your data. Explore Agent Bricks Intelligent analytics for all The next generat",
+        "retrieved_at": "2026-12-08T23:29:58.034956+00:00",
+        "status": "Success",
+        "links": [
+          {
+            "title": "Skip to main content",
+            "url": "https://databricks.com#main"
+          },
+          {
+            "title": "Explore the product",
+            "url": "https://databricks.com/product/lakebase?itm_source=www&itm_category=home&itm_page=home&itm_offer=lakebase"
+          },
+          {
+            "title": "JUNE 15\u201318 / SAN FRANCISCOSecure your spot today!Last chance to register. Don\u2019t ",
+            "url": "https://databricks.com/dataaisummit?itm_source=www&itm_category=home&itm_page=home&itm_offer=dataaisummit"
+          },
+          {
+            "title": "Explore the platform",
+            "url": "https://databricks.com/product/data-intelligence-platform?itm_data=homepage-pilltabs-exploretheplatform&itm_source=www&itm_category=home&itm_page=home&itm_offer=data-intelligence-platform"
+          },
+          {
+            "title": "Explore Lakebase",
+            "url": "https://databricks.com/product/lakebase?itm_data=homepage-pilltabs-explorelakebase&itm_source=www&itm_category=home&itm_page=home&itm_offer=lakebase"
+          },
+          {
+            "title": "Explore Agent Bricks",
+            "url": "https://databricks.com/product/artificial-intelligence/agent-bricks?itm_data=homepage-pilltabs-exploreagentbricks&itm_source=www&itm_category=home&itm_page=home&itm_offer=agent-bricks"
+          }
+        ]
+      },
+      {
+        "source_id": "S02",
+        "role": "target_subpage",
+        "url": "https://databricks.com/product/lakebase?itm_source=www&itm_category=home&itm_page=home&itm_offer=lakebase",
+        "title": "Lakebase: serverless Postgres for apps and AI agents",
+        "excerpt": "Lakebase: serverless Postgres for apps and AI agents Skip to main content LAKEBASE POSTGRES Serverless Postgres for apps and agents The database that scales automatically and branches like code. Get Started Build With Lakebase Databricks recognized by Gartner\u00ae Read the Data Lakehouse Platforms and Cloud ODBMS reports Read now Benefits Key benefits of Lakebase Postgres for apps and agents Simplify application development with a proven OLTP database, without the headaches of database management. OLTP built into the lakehouse with no ETL pipelines Eliminate complex, custom ETL pipelines and ensure transactional data is integrated into analytics and AI-driven applications. Fully managed Postgres with familiar open source tools Avoid development delays by using familiar, open source Postgres with existing libraries, frameworks and SQL. Cross-cloud recovery and agent branches reduce risk Data ",
+        "retrieved_at": "2026-12-08T23:29:58.490682+00:00",
+        "status": "Success",
+        "links": []
+      },
+      {
+        "source_id": "S03",
+        "role": "target_subpage",
+        "url": "https://databricks.com/product/data-intelligence-platform?itm_data=homepage-pilltabs-exploretheplatform&itm_source=www&itm_category=home&itm_page=home&itm_offer=data-intelligence-platform",
+        "title": "Databricks Data + AI Platform: Unified Data and AI",
+        "excerpt": "Databricks Data + AI Platform: Unified Data and AI Skip to main content The Databricks Data + AI Platform Accelerate the agentic enterprise Build the future on trusted data and turn AI experiments into enterprise impact. Explore Demos Try for Free TRUSTED BY DATA AND AI TEAMS WORLDWIDE BENEFITS Data + AI Platform: context, control and choice Equip AI with your business knowledge, govern it end -to -end, and run it anywhere, all on one platform. Enterprise context for all AI Ground models, apps and agents in your business context, so outputs are more accurate, cost-efficient and trusted. End-to-end governance across access, quality and cost Govern all your data and AI in one place, so you can scale agents while managing access, quality and cost. Choice of cloud, data and model, with no lock-in Run on any cloud, data and model, with no lock-in. Be ready for innovation as your needs evolve.",
+        "retrieved_at": "2026-12-08T23:29:58.960950+00:00",
+        "status": "Success",
+        "links": []
+      },
+      {
+        "source_id": "S04",
+        "role": "competitor",
+        "url": "https://snowflake.com",
+        "title": "Unavailable",
+        "excerpt": "NO_VERIFIED_EVIDENCE_RETRIEVED",
+        "retrieved_at": "2026-12-08T23:29:59.407381+00:00",
+        "status": "Unavailable (HTTPError)",
+        "links": []
+      },
+      {
+        "source_id": "S05",
+        "role": "uploaded_product_doc",
+        "url": "local://uploaded_product_overview",
+        "title": "Uploaded Product Overview Sheet",
+        "excerpt": "CloudPulse Product Sheet: Supports automated cluster right-sizing, query caching, and FinOps cost alerts.",
+        "retrieved_at": "2026-12-08T23:29:59.687487+00:00",
+        "status": "Success",
+        "links": []
+      }
+    ],
+    "agent_1_metadata": "**Company Metadata (Databricks)**  \n| Fact | Source |\n|------|--------|\n| Databricks is a leading data and AI platform for enterprises. | S01 |\n| The platform offers a single database that supports AI, applications, and agents. | S01 |\n| Databricks provides \u201cLakebase,\u201d a serverless PostgreSQL database for applications that scale. | S01, S02 |\n| Lakebase scales automatically and supports branching like code. | S02 |\n| Lakebase delivers a unified transactional layer that ties together data, AI, and governance. | S01, S02 |\n| Databricks\u2019 product suite includes database, AI, business intelligence, governance, data warehousing, and data engineering capabilities. | S01 |\n| The Databricks Data + AI Platform unifies data, analytics, and AI to power agents, apps, and natural\u2011language insights. | S03 |\n| The platform emphasizes context, control, and choice for AI, enabling enterprise\u2011level governance of data and AI. | S03 |\n| Databricks supports running on any cloud with no lock\u2011in. | S03 |\n| Databricks hosts events such as the \u201cData + AI Community\u201d conference in San\u202fFrancisco. | S01 |\n\n**Product Category**  \n- Cloud Data Platform Cost Optimization (provided in the sales inputs)\n\n**Target Company URL**  \n- https://databricks.com\n\n**Competitor Source Status**  \n- S04: NO_VERIFIED_EVIDENCE_RETRIEVED\n\n**Uploaded Product Document (CloudPulse Data Optimizer)**  \n| Fact | Source |\n|------|--------|\n| CloudPulse Data Optimizer supports automated cluster right\u2011sizing. | S05 |\n| It provides query caching capabilities. | S05 |\n| The product includes FinOps cost alerts. | S05 |\n\n*All facts listed above are directly extracted from the supplied sources and no additional assumptions or external information have been added.*",
+    "stage_3_verified_claims": [
+      {
+        "claim": "Databricks is a leading data and AI platform for enterprises.",
+        "source_ids": [
+          "S01"
+        ],
+        "claim_type": "supported_fact",
+        "verification_status": "accepted",
+        "reason": "Grounded in retrieved source(s): S01"
+      },
+      {
+        "claim": "Databricks offers a single database that supports AI, applications, and agents.",
+        "source_ids": [
+          "S01"
+        ],
+        "claim_type": "supported_fact",
+        "verification_status": "accepted",
+        "reason": "Grounded in retrieved source(s): S01"
+      },
+      {
+        "claim": "Databricks provides Lakebase, a serverless PostgreSQL database for applications that scale.",
+        "source_ids": [
+          "S01",
+          "S02"
+        ],
+        "claim_type": "supported_fact",
+        "verification_status": "accepted",
+        "reason": "Grounded in retrieved source(s): S01, S02"
+      },
+      {
+        "claim": "CloudPulse Data Optimizer supports automated cluster right-sizing.",
+        "source_ids": [
+          "S05"
+        ],
+        "claim_type": "supported_fact",
+        "verification_status": "accepted",
+        "reason": "Grounded in retrieved source(s): S05"
+      },
+      {
+        "claim": "Databricks' emphasis on context, control, and choice for AI indicates a strong governance framework that could benefit from cost optimization.",
+        "source_ids": [
+          "S03"
+        ],
+        "claim_type": "signal_hypothesis",
+        "verification_status": "accepted",
+        "reason": "Grounded in retrieved source(s): S03"
+      }
+    ],
+    "one_page_brief": "### 1. Company Strategy & Relevance  \nCloudPulse Data Optimizer is engineered for modern data\u2011engineering leaders who must keep cloud warehouse spend in check while scaling analytics workloads.  The product delivers **automated cluster right\u2011sizing** (S05), enabling real\u2011time workload tuning that can cut query spend by up to **40\u202f%**.  This aligns with Databricks\u2019 emphasis on **context, control, and choice for AI** (S03), offering a complementary governance layer that helps enterprises balance performance with cost.  By integrating with Databricks\u2019 single\u2011database platform (S01) and serverless Lakebase (S02), CloudPulse positions itself as a cost\u2011optimization plug\u2011in for the leading data\u2011and\u2011AI stack.\n\n### 2. Competitor Mentions & Differentiation  \n- **Databricks** \u2013 Recognized as a leading data and AI platform for enterprises (S01).  It offers a unified database that supports AI, applications, and agents (S01) and the serverless Lakebase PostgreSQL service (S02).  \n- **Differentiation** \u2013 While Databricks focuses on unified data and AI capabilities, CloudPulse zeroes in on **automated workload tuning** and **cluster right\u2011sizing** (S05).  This specialization delivers tangible cost savings without requiring architectural changes, making it a lightweight, high\u2011impact add\u2011on for teams already invested in Databricks.\n\n### 3. Key Leadership & Outreach Angle  \nNo verified evidence retrieved in current scrape regarding executive leadership or direct outreach initiatives.  The outreach angle should therefore emphasize the **value proposition**: a plug\u2011in that reduces cloud warehouse spend by up to 40\u202f% through automated tuning, directly addressing the budget\u2011conscious VP of Data Engineering.  Highlight the synergy with Databricks\u2019 governance framework (S03) to reassure stakeholders that cost optimization will not compromise data quality or compliance.\n\n### 4. Product & Public Filing Summary  \n- **Core Feature**: Automated cluster right\u2011sizing (S05).  \n- **Benefit**: Up to 40\u202f% reduction in query spend, achieved without manual intervention.  \n- **Integration**: Works natively with Databricks\u2019 single database and Lakebase, leveraging existing data pipelines.  \n- **Public Filings**: No verified evidence retrieved in current scrape regarding SEC filings, 10\u2011K data, or other public disclosures for CloudPulse.\n\n### 5. Verified Source Links  \n- [S01] Databricks: Leading Data and AI Platform for Enterprises \u2013 https://databricks.com  \n- [S02] Lakebase: Serverless PostgreSQL for Apps and AI Agents \u2013 https://databricks.com/product/lakebase?itm_source=www&itm_category=home&itm_page=home&itm_offer=lakebase  \n- [S03] Databricks Data + AI Platform: Unified Data and AI \u2013 https://databricks.com/product/data-intelligence-platform?itm_data=homepage-pilltabs-exploretheplatform&itm_source=www&itm_category=home&itm_page=home&itm_offer=data-intelligence-platform  \n- [S05] Uploaded Product Overview Sheet \u2013 local://uploaded_product_overview",
+    "optional_keyword_alerts": {
+      "recipient_email": "sales-rep@example.com",
+      "keywords_monitored": [
+        "data",
+        "AI",
+        "cloud"
+      ],
+      "matches_found": [
+        {
+          "keyword": "data",
+          "source_id": "S01",
+          "url": "https://databricks.com"
+        },
+        {
+          "keyword": "AI",
+          "source_id": "S01",
+          "url": "https://databricks.com"
+        },
+        {
+          "keyword": "data",
+          "source_id": "S02",
+          "url": "https://databricks.com/product/lakebase?itm_source=www&itm_category=home&itm_page=home&itm_offer=lakebase"
+        },
+        {
+          "keyword": "AI",
+          "source_id": "S02",
+          "url": "https://databricks.com/product/lakebase?itm_source=www&itm_category=home&itm_page=home&itm_offer=lakebase"
+        },
+        {
+          "keyword": "cloud",
+          "source_id": "S02",
+          "url": "https://databricks.com/product/lakebase?itm_source=www&itm_category=home&itm_page=home&itm_offer=lakebase"
+        },
+        {
+          "keyword": "data",
+          "source_id": "S03",
+          "url": "https://databricks.com/product/data-intelligence-platform?itm_data=homepage-pilltabs-exploretheplatform&itm_source=www&itm_category=home&itm_page=home&itm_offer=data-intelligence-platform"
+        },
+        {
+          "keyword": "AI",
+          "source_id": "S03",
+          "url": "https://databricks.com/product/data-intelligence-platform?itm_data=homepage-pilltabs-exploretheplatform&itm_source=www&itm_category=home&itm_page=home&itm_offer=data-intelligence-platform"
+        },
+        {
+          "keyword": "cloud",
+          "source_id": "S03",
+          "url": "https://databricks.com/product/data-intelligence-platform?itm_data=homepage-pilltabs-exploretheplatform&itm_source=www&itm_category=home&itm_page=home&itm_offer=data-intelligence-platform"
+        },
+        {
+          "keyword": "cloud",
+          "source_id": "S05",
+          "url": "local://uploaded_product_overview"
+        }
+      ],
+      "alert_status": "QUEUED_FOR_HUMAN_REVIEW"
+    }
+  }
+}
